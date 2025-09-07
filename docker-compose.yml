@@ -1,0 +1,9 @@
+version: "3"
+
+services:
+  review_game_fe:
+    image: review_game_fe:1.0
+    container_name: review_game_fe
+    restart: always
+    ports:
+      - "80:80"
